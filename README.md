@@ -4,7 +4,6 @@
 <a href="https://linkedin.com/in/sougata-chongder-82198737a"><img src="https://img.shields.io/badge/LinkedIn-14142e?style=for-the-badge&logo=linkedin&logoColor=31d2f2&labelColor=0b0b1e"/></a>
 <a href="mailto:sougatachongder8@gmail.com"><img src="https://img.shields.io/badge/Gmail-14142e?style=for-the-badge&logo=gmail&logoColor=ff3d7f&labelColor=0b0b1e"/></a>
 <a href="https://instagram.com/sougata_010"><img src="https://img.shields.io/badge/Instagram-14142e?style=for-the-badge&logo=instagram&logoColor=ffd23f&labelColor=0b0b1e"/></a>
-<a href="https://agentica-ai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-14142e?style=for-the-badge&logo=vercel&logoColor=5fd35f&labelColor=0b0b1e"/></a>
 <a href="https://github.com/sougata010"><img src="https://img.shields.io/badge/GitHub-14142e?style=for-the-badge&logo=github&logoColor=ff7a2f&labelColor=0b0b1e"/></a>
 <br/>
 <img src="https://img.shields.io/badge/Status-Open%20to%20Collabs-5fd35f?style=flat-square"/>
